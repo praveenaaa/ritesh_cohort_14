@@ -6,7 +6,8 @@ class Address {
 	  Address(String city, String state, String country) {    
 	    this.city = city;    
 	    this.state = state;    
-	    this.country = country;    
+	    this.country = country; 
+		  System.out.println("We are in constructor");
 	 }    
 	}    
 	
